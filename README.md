@@ -1,14 +1,14 @@
 # Food-Management
 # 🍔 Food Management System
 
-## 📌 About The Project
+# 📌 About The Project
 The **Food Management System** is a Python-based project developed using Object-Oriented Programming (OOP) concepts.
 
 This project allows users to manage food items, search for food, purchase food, check food prices, view available food items, and calculate the total bill.
 
 It provides a simple menu-driven interface for managing food operations.
 
-## 🚀 Features
+# 🚀 Features
 
 - **Food Details:** Enter food name and price.
 - **Search Food:** Check whether a food item is available.
@@ -18,7 +18,7 @@ It provides a simple menu-driven interface for managing food operations.
 - **Total Bill:** Calculate the total purchase amount.
 - **Menu-Driven System:** Easy-to-use menu options.
 
-## 🍕 Available Food Menu
+# 🍕 Available Food Menu
 
 | Food Item | Price (₹) |
 |---|---:|
@@ -29,7 +29,7 @@ It provides a simple menu-driven interface for managing food operations.
 | Chilli Patato | 130 |
 | Paw Bhaji | 75 |
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
 - Python
 - Object-Oriented Programming (OOP)
@@ -38,7 +38,7 @@ It provides a simple menu-driven interface for managing food operations.
 - Functions and Methods
 - User Input and Output
 
-## 💻 How to Run the Project
+# 💻 How to Run the Project
 
 1. Clone this repository:
 
@@ -58,7 +58,7 @@ It provides a simple menu-driven interface for managing food operations.
 
 5. Run all cells and start using the project.
 
-## 📚 What I Learned
+# 📚 What I Learned
 
 - Understanding Python Classes and Objects.
 - Using Constructor (`__init__`).
@@ -68,11 +68,11 @@ It provides a simple menu-driven interface for managing food operations.
 - Implementing a menu-driven program.
 - Managing food purchases and calculating bills.
 
-## 🎯 Project Purpose
+# 🎯 Project Purpose
 
 The main purpose of this project is to improve my Python programming skills and understand the practical implementation of Object-Oriented Programming.
 
-## 👨‍💻 Developer
+# 👨‍💻 Developer
 
 **Roshan Bisht**
 
